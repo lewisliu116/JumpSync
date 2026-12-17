@@ -48,6 +48,7 @@ macos/Scripts/uv_bin/
 macos/Scripts/venv/
 macos/Scripts/export_json/
 macos/Scripts/export_media/
+macos/Scripts/.export_stamp
 
 # Node (just in case)
 node_modules/
